@@ -1,4 +1,5 @@
 [English](README.md) | **Русский**
+<p align="center"><img width="187" height="72" alt="image" src="https://github.com/user-attachments/assets/00f6fec2-c469-4189-af7f-fc5c386d1817" /></p>
 # 🧮 Calc paste helper (SmartFloat Edition)
 
 Крошечная утилита (~15 КБ), исправляющая многолетнюю проблему стандартного калькулятора Windows 10 / 11 при работе с дробными числами и буфером обмена.
