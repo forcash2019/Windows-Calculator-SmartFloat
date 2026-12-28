@@ -1,5 +1,8 @@
 **English** | [Русский](README.ru.md)
 
+<p align="center"><img width="187" height="72" alt="image" src="https://github.com/user-attachments/assets/00f6fec2-c469-4189-af7f-fc5c386d1817" /></p>
+
+
 # 🧮 Calc paste helper (SmartFloat Edition)
 
 A tiny utility (~13 KB) that fixes a long-standing issue with the standard Windows 10/11 calculator regarding decimal numbers and the clipboard.
