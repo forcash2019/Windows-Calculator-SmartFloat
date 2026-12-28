@@ -1,5 +1,5 @@
 [English](README.md) | **Русский**
-# 🧮 CalcHelper (SmartFloat Edition)
+# 🧮 Calc paste helper (SmartFloat Edition)
 
 Крошечная утилита (~15 КБ), исправляющая многолетнюю проблему стандартного калькулятора Windows 10 / 11 при работе с дробными числами и буфером обмена.
 
