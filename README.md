@@ -1,6 +1,6 @@
 **English** | [Русский](README.ru.md)
 
-# 🧮 CalcPaste (SmartFloat Edition)
+# 🧮 CalcHelper (SmartFloat Edition)
 
 A tiny utility (~13 KB) that fixes a long-standing issue with the standard Windows 10/11 calculator regarding decimal numbers and the clipboard.
 
